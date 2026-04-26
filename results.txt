@@ -1,0 +1,37 @@
+Graph A:
+BFS Path (list): [0, 7]
+DFS Path (list): [0, 7]
+BFS Nodes (list): 4
+DFS Nodes (list): 6
+BFS Time (list): 0.001955 ms
+DFS Time (list): 0.001287 ms
+BFS Memory (list): 1488
+DFS Memory (list): 464
+
+BFS Path (matrix): [0, 7]
+DFS Path (matrix): [0, 7]
+BFS Nodes (matrix): 4
+DFS Nodes (matrix): 6
+BFS Time (matrix): 0.004625 ms
+DFS Time (matrix): 0.002813 ms
+BFS Memory (matrix): 1888
+DFS Memory (matrix): 1104
+
+Graph B
+BFS Path (list): ['A', 'B', 'D', 'E', 'F', 'M', 'O']
+DFS Path (list): ['A', 'C', 'D', 'E', 'F', 'M', 'O']
+BFS Nodes (list): 14
+DFS Nodes (list): 7
+BFS Time (list): 0.003195 ms
+DFS Time (list): 0.001812 ms
+BFS Memory (list): 1816
+DFS Memory (list): 1032
+
+BFS Path (matrix): ['A', 'C', 'D', 'E', 'F', 'M', 'O']
+DFS Path (matrix): ['A', 'B', 'D', 'E', 'F', 'M', 'O']
+BFS Nodes (matrix): 14
+DFS Nodes (matrix): 7
+BFS Time (matrix): 0.008202 ms
+DFS Time (matrix): 0.004625 ms
+BFS Memory (matrix): 2472
+DFS Memory (matrix): 1672
